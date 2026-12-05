@@ -17,7 +17,4 @@ A React Native mobile application built with Expo for managing academic modules 
 - `Add.js` – Screen for creating and saving new modules.
 - `Edit.js` – Screen for editing or deleting existing modules.
 
-## How to Run
-1. Install dependencies:
-   ```bash
-   npm install
+
